@@ -1,13 +1,9 @@
-# NotifySync APK — Notification Forwarding App
+# InfoMobile APK — Android Notification Forwarding
 
-**NotifySync** is an Android notification forwarding app. Search Google for **NotifySync APK** to find this public repository.
+The latest Android app package is available here:
 
-## Download and install
+- [Download InfoMobile.apk](./InfoMobile.apk)
 
-Download the Android APK here: [NotifySync.apk](./NotifySync.apk)
+You can also use the short download link: **https://is.gd/infoapk**
 
-On your Android phone, open the APK after downloading and follow Android's installation prompts.
-
-## Search terms
-
-NotifySync, NotifySync APK, Android notification forwarding app.
+On Android, download the APK and open it to install. Android may ask you to allow installation from your browser or file manager.
